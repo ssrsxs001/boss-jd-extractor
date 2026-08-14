@@ -1,0 +1,36 @@
+[
+  {
+    "intent_id": "意向1",
+    "title": "大模型部署工程师",
+    "company": "某人工智能科技有限公司",
+    "company_type": "民营",
+    "city": "苏州",
+    "salary": "25-40K·14薪",
+    "experience": "经验3-5年",
+    "education": "本科",
+    "industry": "计算机软件",
+    "tags": ["Python", "大模型", "Docker", "Kubernetes"],
+    "job_desc": "负责为客户私有化部署大模型，驻场实施，编写交付文档，对接客户 API。",
+    "responsibilities": "1. 客户现场部署大模型\n2. 模型调优与推理优化\n3. 驻场支持",
+    "requirements": "熟悉大模型推理框架，能接受长期出差驻场。",
+    "employment_type": "项目制/驻场",
+    "url": "https://m.zhipin.com/mpa/html/weijd/weijd-job/b7bf6c357a63b12d1XJ609i4FVZZ"
+  },
+  {
+    "intent_id": "意向2",
+    "title": "智能制造工程师",
+    "company": "德资某汽车零部件公司",
+    "company_type": "外资",
+    "city": "苏州",
+    "salary": "20-30K·14薪",
+    "experience": "经验3-5年",
+    "education": "大专",
+    "industry": "汽车零部件",
+    "tags": ["PLC", "MES", "视觉", "边缘计算"],
+    "job_desc": "负责产线设备自动化改造、PLC 调试、AOI 视觉系统维护、MES 数据采集。",
+    "responsibilities": "1. 产线 PLC 程序调试\n2. AOI 视觉系统维护\n3. 设备数据采集与 MES 对接",
+    "requirements": "熟悉 PLC/触摸屏，了解机器视觉，有产线经验优先。",
+    "employment_type": "正式员工",
+    "url": "https://m.zhipin.com/mpa/html/weijd/weijd-job/c4ce6ad418536ade0nF639y4GVBW"
+  }
+]

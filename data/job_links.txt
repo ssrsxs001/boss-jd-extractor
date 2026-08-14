@@ -1,0 +1,18 @@
+# BOSS 职位链接清单
+# 格式：意向编号|职位链接
+# 说明：BOSS 直聘详情接口存在风控(code:37)，无法在服务器侧直接抓取。
+# 使用流程：在已登录 BOSS 直聘的浏览器打开链接，将详情页内容保存为 html，
+# 或复制职位描述粘贴为 txt，交由提取器解析。
+
+意向1|https://m.zhipin.com/mpa/html/weijd/weijd-job/b7bf6c357a63b12d1XJ609i4FVZZ
+意向2|https://m.zhipin.com/mpa/html/weijd/weijd-job/c4ce6ad418536ade0nF639y4GVBW
+意向3|https://m.zhipin.com/mpa/html/weijd/weijd-job/166d3950b1d99a5f0nJ-2ty-FlNZ
+意向4|https://m.zhipin.com/mpa/html/weijd/weijd-job/91736fb7b28610ea1nN_3t66GVFX
+意向5|https://m.zhipin.com/mpa/html/weijd/weijd-job/ea7a0b5d001052460nZ-3Nm6EldU
+意向6|https://m.zhipin.com/mpa/html/weijd/weijd-job/6330813b790a6dc30nJ_2tS9FFZS
+意向7|https://m.zhipin.com/mpa/html/weijd/weijd-job/8f9bbf25b6e490990nJ_3tu0FlBU
+意向8|https://m.zhipin.com/mpa/html/weijd/weijd-job/ff3998a4cd21a6090nF-3dq4FFBV
+意向9|https://m.zhipin.com/mpa/html/weijd/weijd-job/d65b82e8756062a50nJ_3dS7GVtR
+意向10|https://m.zhipin.com/mpa/html/weijd/weijd-job/8a965b4afa4935360nF_39S8E1ZS
+意向11|https://m.zhipin.com/mpa/html/weijd/weijd-job/7c6207953950fa110nF42N-6F1FQ
+意向12|https://m.zhipin.com/mpa/html/weijd/weijd-job/1ee65b9d3e70c7b80nJ-3NS_FlVR
