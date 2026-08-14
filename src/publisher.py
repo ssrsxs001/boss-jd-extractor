@@ -43,17 +43,18 @@ def commit_and_push(
     if not (repo_dir / ".git").exists():
         run_git(["init", "-b", branch], repo_dir)
 
-    for f in files or []:
+    for f in (files or ["."]):
         run_git(["add", f], repo_dir)
-    if not run_git(["status", "--porcelain"], repo_dir):
-        return "无改动，跳过提交"
 
     remotes = run_git(["remote"], repo_dir)
     if remotes:
         run_git(["remote", "remove", "origin"], repo_dir)
     run_git(["remote", "add", "origin", remote_url], repo_dir)
-    msg = commit_msg or "docs: 更新 BOSS 职位提取与分析报告"
-    run_git(["commit", "-m", msg], repo_dir)
     run_git(["branch", "-M", branch], repo_dir)
+
+    if run_git(["status", "--porcelain"], repo_dir):
+        msg = commit_msg or "docs: 更新 BOSS 职位提取与分析报告"
+        run_git(["commit", "-m", msg], repo_dir)
+
     run_git(["push", "-u", "origin", branch], repo_dir)
     return f"已推送到 {branch} 分支"
